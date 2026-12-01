@@ -270,7 +270,7 @@ if (patch) {
         const prefix = read('persona.md');
         if (prefix.length < 800) bad('persona.md 太短，四要素与流程写不全');
         else ok(`persona.md：${prefix.length} 字`);
-        for (const marker of ['W 我是', 'P 要什么', 'A 给谁', 'C 约束', '四轮', 'S1.5', '文件类', 'F2.5', '总体意见', '只有正文', '自检 8 条', '加载 wpac 技能', 'preflight', 'C1 形式', '继续补充', '管线', 'S6 交付', '姜涛']) {
+        for (const marker of ['W 我是', 'P 要什么', 'A 给谁', 'C 约束', '四轮', 'S1.5', '文件类', 'F2.5', '总体意见', 'S1.6', 'ELI5', '语言模式', '只有正文', '自检 8 条', '加载 wpac 技能', 'preflight', 'C1 形式', '继续补充', '管线', 'S6 交付', '姜涛']) {
           if (!prefix.includes(marker)) bad(`persona.md 缺少段落标记：${marker}`);
         }
       }
