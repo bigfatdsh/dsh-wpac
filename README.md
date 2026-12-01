@@ -97,6 +97,15 @@ cordis.patch.yml（预设 wpac）
 - **一轮确认**：按 feedback 改完、跑 preflight 直接交付，不再弹第二轮（除非用户明确要求复看）；`cancel` / `timeout` / `no-client` / `superseded` 一律不许交付。宿主是单槽队列：新的一条进来，旧的自动作废，不会出现「确认完又冒出一个旧弹窗」。
 - **排障**：`/tmp/wpac-review-boot.log` 里看 `row apply` → `endpoint mounted` → `tool registered` → `client half is alive`（客户端在轮询）→ `modal slot registered`（弹窗槽位挂上）→ `review start: #id kind=… format=… modules=N withText=M`。断在哪一步就知道缺哪半。
 
+## 语言模式（实验性）：ELI5
+
+文字类与文件类（Word / PPT / PDF / 表格）委托开头会问一次「这次启用 ELI5 语言模式（实验性）吗？」：
+
+- **启用**：按 `skills/wpac/references/语言模式-ELI5.md` 写——白话，但只删词不删事实（路径 / 数字 / 错误码 / 命令 / 口径一个不丢），不做儿童解释、不缩短字数；
+- **不启用**：按默认写法，不读参考文件（不占上下文）。
+
+文件类委托时，这个开关和「文件类 WPAC」开关会在**同一次提问**里出现。
+
 ## 安装
 
 ```bash
